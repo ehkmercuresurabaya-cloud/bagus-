@@ -1,0 +1,6 @@
+{
+  "name": "Bagus Defect Hotel",
+  "description": "Aplikasi offline operasional hotel defect list dengan upload foto, impor, dan ekspor hasil foto ke format MS Excel (.xlsx).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

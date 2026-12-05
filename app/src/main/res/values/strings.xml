@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Bagus Defect Hotel</string>
+    <string name="app_tagline">Offline Hotel Defect &amp; Inspection Tracker</string>
+    <string name="nav_defects">Defect List</string>
+    <string name="nav_excel">Impor &amp; Ekspor</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="action_add_defect">Tambah Defect</string>
+    <string name="action_save">Simpan Defect</string>
+    <string name="action_export_excel">Ekspor ke Excel (.xlsx)</string>
+    <string name="action_import_excel">Impor dari Excel (.xlsx)</string>
+    <string name="action_share_excel">Bagikan File Excel</string>
+    <string name="cd_hotel_banner">Ilustrasi koridor hotel Bagus Defect Hotel</string>
+    <string name="cd_before_photo">Foto temuan kerusakan sebelum perbaikan</string>
+    <string name="cd_after_photo">Foto hasil sesudah perbaikan</string>
+</resources>
